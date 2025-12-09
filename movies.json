@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "title": "puspa12",
+      "year": 2222,
+      "genre": "action",
+      "id": "2e43"
+    },
+    {
+      "id": "06d7",
+      "title": "hero",
+      "genre": "action",
+      "year": 2022
+    },
+    {
+      "id": "9aec",
+      "title": "new",
+      "genre": "action",
+      "year": 2944
+    },
+    {
+      "id": "e00f",
+      "title": "dangal",
+      "genre": "thriller",
+      "year": 1234
+    }
+  ]
+}
